@@ -1,1 +1,1 @@
-#MY local repo(repostry) going into localsystem
+#MY local repo(repostry) from localsystem
